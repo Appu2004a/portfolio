@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Abhijith A — ECE Engineer & Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<canvas id="canvas"></canvas>
+
+<nav id="navbar">
+  <div class="nav-logo">ABHIJITH.A</div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#certifications">Certs</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:1.5rem;">
+    <div class="nav-clock" id="clock">00:00:00 IST</div>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<section id="hero">
+  <div class="hero-badge">
+    <div class="badge-dot"></div>Iam live
+  </div>
+
+  <div class="hero-name">
+    <span>ABHIJITH A</span>
+  </div>
+
+  <div class="hero-typewriter">
+    <span id="typewriter"></span><span class="cursor-blink"></span>
+  </div>
+
+  <p class="hero-tagline">ഏവർക്കും നമസ്കാരം</p>
+
+  <div class="hero-cta">
+    <button class="btn-primary" onclick="document.getElementById('projects').scrollIntoView();">View Projects</button>
+    <button class="btn-outline" onclick="document.getElementById('contact').scrollIntoView();">Contact Me</button>
+  </div>
+
+  <div class="hero-scroll">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<section id="about" class="reveal">
+  <div class="section-label">01 // About Me</div>
+  <h2 class="section-title">Engineering <em>Innovation</em></h2>
+  <p class="section-sub">I am a 2026 passout Electronics and Communication Engineering student with a strong passion for programming, embedded systems, IoT, machine learning, and modern technologies. I continuously explore new technologies and enjoy solving practical problems through creativity and engineering.</p>
+  
+  <div class="about-grid">
+    <div class="brutal-box">
+      <div class="info-row"><strong>Name:</strong> Abhijith A</div>
+      <div class="info-row"><strong>Email:</strong> abhijith2004a@gmail.com</div>
+      <div class="info-row"><strong>Phone:</strong> +91 9961029231</div>
+      <div class="info-row"><strong>Location:</strong> Chengannur, Kerala, India</div>
+      <div class="info-row"><strong>Nationality:</strong> Indian</div>
+    </div>
+    <div class="about-right">
+      <div class="stat-card brutal-box">
+        <div class="stat-num">3+</div>
+        <div class="stat-label">Featured Projects</div>
+      </div>
+      <div class="stat-card brutal-box">
+        <div class="stat-num">10+</div>
+        <div class="stat-label">Certifications</div>
+      </div>
+      <div class="stat-card brutal-box">
+        <div class="stat-num">2</div>
+        <div class="stat-label">Leadership Roles</div>
+      </div>
+      <div class="stat-card brutal-box">
+        <div class="stat-num">4+</div>
+        <div class="stat-label">Workshops Led</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="reveal">
+  <div class="section-label">02 // Expertise</div>
+  <h2 class="section-title">Technical <em>Arsenal</em></h2>
+  <p class="section-sub">A comprehensive overview of my technical proficiencies ranging from low-level hardware design to web development and data science.</p>
+
+  <div class="skills-container">
+    <div>
+      <div class="skill-group-label">Core Professional Skills</div>
+      <div class="skill-pills">
+        <div class="pill">Adaptability</div>
+        <div class="pill">Team Leadership</div>
+        <div class="pill">Public Speaking</div>
+        <div class="pill">Technical Mentoring</div>
+      </div>
+    </div>
+    <div>
+      <div class="skill-group-label">Embedded Systems & IoT</div>
+      <div class="skill-pills">
+        <div class="pill">ESP32 & Arduino</div>
+        <div class="pill">Microcontrollers</div>
+        <div class="pill">LoRa Communication</div>
+        <div class="pill">Blynk Platform</div>
+        <div class="pill">AWS IoT Basics</div>
+      </div>
+    </div>
+    <div>
+      <div class="skill-group-label">Programming & Web</div>
+      <div class="skill-pills">
+        <div class="pill">Python</div>
+        <div class="pill">C / C++</div>
+        <div class="pill">Embedded C</div>
+        <div class="pill">HTML / CSS</div>
+        <div class="pill">JavaScript Basics</div>
+      </div>
+    </div>
+    <div>
+      <div class="skill-group-label">AI & Software Tools</div>
+      <div class="skill-pills">
+        <div class="pill">Machine Learning Basics</div>
+        <div class="pill">Data Analysis</div>
+        <div class="pill">AutoCAD & SketchUp</div>
+        <div class="pill">Video Editing</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="reveal">
+  <div class="section-label">03 // Career</div>
+  <h2 class="section-title">Work <em>Experience</em></h2>
+  <p class="section-sub">Professional roles and technical leadership experiences shaping my career trajectory.</p>
+
+  <div class="timeline">
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="tl-card">
+        <div class="tl-header">
+          <div class="tl-role">Data Science & Machine Learning Intern</div>
+          <div class="tl-period">June 2025</div>
+        </div>
+        <div class="tl-org">TechMaghi (Kalamassery, Kochi)</div>
+        <ul class="tl-points">
+          <li>Developed a Fake News Detection System.</li>
+          <li>Conducted extensive Netflix India and Amazon Data Analysis.</li>
+          <li>Gained practical skills in Data Preprocessing, Machine Learning Models, and Data Visualization.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="tl-card">
+        <div class="tl-header">
+          <div class="tl-role">Tech Incharge Hardware</div>
+          <div class="tl-period">March 2024 – May 2025</div>
+        </div>
+        <div class="tl-org">PRODDEC CEC</div>
+        <ul class="tl-points">
+          <li>Led student technical activities and coordinated hardware project execution.</li>
+          <li>Developed a Dog Repeller Device.</li>
+          <li>Conducted multiple workshops on Arduino, Logic Circuits, HTML/CSS, and Machine Learning with Python.</li>
+          <li>Mentored students in hands-on technical environments.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="tl-card">
+        <div class="tl-header">
+          <div class="tl-role">Social Media Lead</div>
+          <div class="tl-period">February 2024 – June 2025</div>
+        </div>
+        <div class="tl-org">NSS CEC Unit</div>
+        <ul class="tl-points">
+          <li>Managed official social media platforms (Instagram, Facebook, LinkedIn) and handled website updates.</li>
+          <li>Created promotional content to significantly improve digital engagement and community interactions.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="reveal">
+  <div class="section-label">04 // Portfolio</div>
+  <h2 class="section-title">Featured <em>Projects</em></h2>
+  <p class="section-sub">A selection of my best work across IoT, Web Development, and Embedded Systems.</p>
+
+  <div class="projects-grid">
+    <div class="project-card">
+      <div class="project-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 16H9m10 0h3v-3.15a1 1 0 0 0-.84-.99L16 11l-2.7-3.6a2 2 0 0 0-1.6-.8H5.3a2 2 0 0 0-1.6.8L1 11l-.16.81A1 1 0 0 0 2 12.85V16h3m4 0h6m-6 0a2 2 0 1 1-4 0 2 2 0 0 1 4 0zm10 0a2 2 0 1 1-4 0 2 2 0 0 1 4 0z"></path></svg>
+      </div>
+      <div class="project-title">Adaptive Cruise Control with Crash Alert</div>
+      <div class="project-desc">IoT-enabled vehicle safety system built with ESP32. Features distance monitoring, dynamic speed regulation, automatic emergency alerts, and live Google Maps location sharing via MacroDroid.</div>
+      <div class="project-tags">
+        <span class="tag">ESP32</span>
+        <span class="tag">Embedded C/C++</span>
+        <span class="tag">Ultrasonic/Accelerometer</span>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 12 12 17 22 12"></polyline><polyline points="2 17 12 22 22 17"></polyline></svg>
+      </div>
+      <div class="project-title">Underground Mines Monitoring System</div>
+      <div class="project-desc">A 24x7 IoT-based system utilizing LoRa communication for miner safety. Real-time tracking of multi-gas sensors (CH₄, CO, H₂S, H₂, CO₂), temperature, humidity with black box data logging and wireless alerts.</div>
+      <div class="project-tags">
+        <span class="tag">ESP32</span>
+        <span class="tag">LoRa Transmitter</span>
+        <span class="tag">Multi Gas Sensors</span>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+      </div>
+      <div class="project-title">Hotstar UI Clone</div>
+      <div class="project-desc">A fully responsive frontend web clone of the Hotstar streaming platform. Includes a dynamic user interface, navigation bars, interactive sliders, and content layouts built in CodeSandbox.</div>
+      <div class="project-tags">
+        <span class="tag">HTML5</span>
+        <span class="tag">CSS3 / Bootstrap</span>
+        <span class="tag">JavaScript</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="education" class="reveal">
+  <div class="section-label">05 // Academics</div>
+  <h2 class="section-title">Education <em>&</em> Stats</h2>
+
+  <div class="edu-grid">
+    <div class="edu-card">
+      <div class="edu-year">2022 – 2026</div>
+      <div class="edu-degree">Bachelor of Technology (B.Tech)</div>
+      <div class="edu-inst">Electronics & Communication Engineering<br>College of Engineering Chengannur (KTU)</div>
+      <div class="edu-score">Current CGPA: <strong>7.39 / 10</strong></div>
+    </div>
+
+    <div class="edu-card">
+      <div class="edu-year">2020 – 2022</div>
+      <div class="edu-degree">Higher Secondary (Computer Science)</div>
+      <div class="edu-inst">Bishop Hodges Higher Secondary School<br>Mavelikkara, Kerala</div>
+      <div class="edu-score">Score: <strong>93.5%</strong> (1123/1200)</div>
+    </div>
+
+    <div class="edu-card">
+      <div class="edu-year">Passed 2020</div>
+      <div class="edu-degree">Secondary Education (SSLC)</div>
+      <div class="edu-inst">Lohia Memorial High School<br>Venmony, Alappuzha</div>
+      <div class="edu-score">Score: <strong>97.78%</strong></div>
+    </div>
+  </div>
+</section>
+
+<section id="certifications" class="reveal">
+  <div class="section-label">06 // Accolades</div>
+  <h2 class="section-title">Licenses <em>&</em> Certifications</h2>
+  
+  <div class="cert-grid">
+    <div class="cert-item">
+      <div class="cert-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path><path d="M4 22h16"></path><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path><path d="M18 2H6v7a6 6 0 0 0 12 0V2z"></path></svg>
+      </div>
+      <div class="cert-name">NPTEL Applied Accelerated Artificial Intelligence (12 Weeks)</div>
+    </div>
+    <div class="cert-item">
+      <div class="cert-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path></svg>
+      </div>
+      <div class="cert-name">AWS Training: Getting Started with AWS IoT Greengrass</div>
+    </div>
+    <div class="cert-item">
+      <div class="cert-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+      </div>
+      <div class="cert-name">Microsoft Learn Student Certification</div>
+    </div>
+    <div class="cert-item">
+      <div class="cert-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+      </div>
+      <div class="cert-name">DevTown Data Science Using Python Certificate</div>
+    </div>
+    <div class="cert-item">
+      <div class="cert-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"></path><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"></path><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path></svg>
+      </div>
+      <div class="cert-name">Young Innovators Programme (YIP) 5.0 Recognition</div>
+    </div>
+    <div class="cert-item">
+      <div class="cert-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+      </div>
+      <div class="cert-name">Google Developer Group Bootcamp Certificate</div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="reveal">
+  <div class="section-label">07 // Connect</div>
+  <h2 class="section-title" style="text-align:center;">Let's <em>Talk</em></h2>
+  
+  <div class="contact-inner">
+    <div class="contact-glow-box">
+      <div class="contact-links">
+        <a href="mailto:abhijith2004a@gmail.com" class="contact-link">
+          <div class="cl-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          </div>
+          <div>
+            <div class="cl-label">Email</div>
+            <div class="cl-value">abhijith2004a@gmail.com</div>
+          </div>
+        </a>
+        <a href="tel:+919961029231" class="contact-link">
+          <div class="cl-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
+          </div>
+          <div>
+            <div class="cl-label">Phone</div>
+            <div class="cl-value">+91 9961029231</div>
+          </div>
+        </a>
+        <div class="contact-link" style="cursor:default;">
+          <div class="cl-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+          </div>
+          <div>
+            <div class="cl-label">Location</div>
+            <div class="cl-value">Chengannur, Kerala - 690509</div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="social-row">
+        <a href="https://www.instagram.com/_abhi_jithe/" target="_blank" class="social-btn">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+        </a>
+        <a href="https://www.facebook.com/abhijith.appu.3192/about/" target="_blank" class="social-btn">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-left">
+    © 2026 Abhijith A. All rights reserved.
+  </div>
+  <div class="footer-right">
+    ENGINEER // DEVELOPER // CREATOR
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
